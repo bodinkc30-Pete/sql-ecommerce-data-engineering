@@ -1,0 +1,110 @@
+{
+  "source_commit": "912f1f8a62da2c37e7f7d6dab939956830238f44",
+  "environment": "isolated tracked-only synthetic demo",
+  "audit": {
+    "runs": [
+      {
+        "run_id": "60d36b03-e608-4ea7-9beb-3e05833ec152",
+        "run_status": "SUCCESS",
+        "run_type": "NORMAL",
+        "recovery_of_run_id": null,
+        "started_at": "2026-12-02 10:25:42",
+        "completed_at": "2026-12-02 10:25:43",
+        "rows_processed": 0,
+        "rows_rejected": 0
+      },
+      {
+        "run_id": "9ef98a6f-5f16-4715-9afe-29c4a95fa837",
+        "run_status": "FAILED",
+        "run_type": "NORMAL",
+        "recovery_of_run_id": null,
+        "started_at": "2026-12-02 10:26:28",
+        "completed_at": "2026-12-02 10:26:29",
+        "rows_processed": 0,
+        "rows_rejected": 0
+      },
+      {
+        "run_id": "04fdc33f-6b6d-4d21-9aa2-a6296888da45",
+        "run_status": "SUCCESS",
+        "run_type": "RECOVERY",
+        "recovery_of_run_id": "9ef98a6f-5f16-4715-9afe-29c4a95fa837",
+        "started_at": "2026-12-02 10:26:29",
+        "completed_at": "2026-12-02 10:26:30",
+        "rows_processed": 0,
+        "rows_rejected": 0
+      }
+    ],
+    "failure_steps": [
+      {
+        "run_id": "9ef98a6f-5f16-4715-9afe-29c4a95fa837",
+        "step_name": "LOAD_RAW_DATA",
+        "status": "FAILED",
+        "attempt_number": 1,
+        "error_type": "FileNotFoundError",
+        "duration_seconds": 0.34321970000019064
+      }
+    ],
+    "alerts": [
+      {
+        "alert_id": 1,
+        "run_id": "9ef98a6f-5f16-4715-9afe-29c4a95fa837",
+        "step_name": "LOAD_RAW_DATA",
+        "alert_type": "STEP_FAILURE",
+        "status": "RESOLVED",
+        "occurrence_count": 1
+      }
+    ],
+    "core_counts": {
+      "customers": 5,
+      "products": 5,
+      "orders": 5,
+      "order_items": 7,
+      "payments": 5
+    },
+    "governance": {
+      "data_assets": 32,
+      "lineage_edges": 34,
+      "lineage_run_events": 36
+    },
+    "foreign_key_check": 0,
+    "recovery_lineage": [
+      {
+        "execution_status": "SKIPPED",
+        "events": 5
+      },
+      {
+        "execution_status": "SUCCESS",
+        "events": 10
+      }
+    ]
+  },
+  "reconciliation": {
+    "customers": {
+      "source_rows": 5,
+      "core_rows": 5,
+      "match": true
+    },
+    "products": {
+      "source_rows": 5,
+      "core_rows": 5,
+      "match": true
+    },
+    "orders": {
+      "source_rows": 5,
+      "core_rows": 5,
+      "match": true
+    },
+    "order_items": {
+      "source_rows": 7,
+      "core_rows": 7,
+      "match": true
+    },
+    "payments": {
+      "source_rows": 5,
+      "core_rows": 5,
+      "match": true
+    }
+  },
+  "unittest_summary": "Ran 193 tests in 1.859s\nOK (skipped=4)",
+  "quality_summary": "[PASS] 01_null_checks.sql: evaluated=27, CRITICAL=0, ERROR=0, WARNING=0, error_rate=0.0000%\n[PASS] 02_duplicate_checks.sql: evaluated=32, CRITICAL=0, ERROR=0, WARNING=0, error_rate=0.0000%\n[PASS] 03_referential_integrity.sql: evaluated=22, CRITICAL=0, ERROR=0, WARNING=0, error_rate=0.0000%\n[PASS] 04_reconciliation_checks.sql: evaluated=17, CRITICAL=0, ERROR=0, WARNING=0, error_rate=0.0000%\n[PASS] 05_business_rule_checks.sql: evaluated=27, CRITICAL=0, ERROR=0, WARNING=0, error_rate=0.0000%\n[PASS] 06_influencer_payment_checks.sql: evaluated=0, CRITICAL=0, ERROR=0, WARNING=0, error_rate=0.0000%\n[PASS] 07_freshness_checks.sql: evaluated=27, CRITICAL=0, ERROR=0, WARNING=0, error_rate=0.0000%\n[SUMMARY] CRITICAL=0, ERROR=0, WARNING=0"
+}
