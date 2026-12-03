@@ -1,0 +1,54 @@
+{
+  "source": "synthetic fixtures from repository test_ingest.py",
+  "runs": [
+    {
+      "run_id": "655e6fa4-9661-4b80-9248-9f841ef0d2e5",
+      "status": "PASS",
+      "kind": "sales",
+      "rows": 31
+    },
+    {
+      "run_id": "cdfa6b19-d15a-42d1-8a67-30ce4157c314",
+      "status": "PASS",
+      "kind": "sales",
+      "rows": 30
+    },
+    {
+      "run_id": "d134bc63-529f-43e1-bd1e-e02f0f95b391",
+      "status": "SKIP",
+      "kind": "sales",
+      "rows": 31
+    },
+    {
+      "run_id": "ed909a99-55c2-448a-b36f-fc67af7e68d6",
+      "status": "FAIL",
+      "kind": "sales",
+      "error_code": "SOURCE_MISSING"
+    },
+    {
+      "run_id": "432adf93-dcee-4320-9bf4-f38d8dad11db",
+      "status": "PASS",
+      "kind": "orders",
+      "rows": 3
+    },
+    {
+      "run_id": "1bd4fdef-01eb-42ca-98b7-c39a02d71563",
+      "status": "SKIP",
+      "kind": "orders",
+      "rows": 3
+    }
+  ],
+  "summary": {
+    "sources": 3,
+    "months": 2,
+    "days": 61,
+    "orders": 2,
+    "items": 3,
+    "refund_conflicts": 1,
+    "monthly_gmv_reconciled": true,
+    "orphan_items": 0,
+    "overlap_days": 1,
+    "integrity": "ok",
+    "foreign_key_violations": 0
+  }
+}

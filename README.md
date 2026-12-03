@@ -1450,3 +1450,9 @@ Hosted regression ran 193 existing tests and 13 synthetic TikTok adapter tests; 
 ![Actual GitHub Actions screenshot](docs/evidence/audit-20261204/ci-direct.png)
 
 The linked register distinguishes native UI screenshots, log-view captures, simulations and unverified production controls.
+
+## Fresh native SQL evidence — 4 December 2026
+
+Fresh run of the repository TikTok adapter with fictional two-month reports and three order-item rows. 61 daily rows, two orders, three items, one refund conflict, three PASS, two SKIP and one deliberate SOURCE_MISSING failure. Monthly GMV reconciled, integrity_check ok, zero foreign-key violations. Amounts are synthetic satang. Missing-source audit is shown; a linked recovery of that missing file was not asserted in this run.
+
+[Native SQL captures, reproducibility, machine-readable results and boundaries](docs/evidence/native-sql-20261204/EVIDENCE.md).
