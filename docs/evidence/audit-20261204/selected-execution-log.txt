@@ -1,0 +1,17 @@
+2026-12-03T15:32:08.2160487Z OK
+2026-12-03T15:32:10.2990782Z test_rejected_records_have_lineage (test_quality_checks.QualityCheckTestCase.test_rejected_records_have_lineage) ... ok
+2026-12-03T15:32:10.3231696Z test_schema_drift_missing_expected_column_raises_value_error (test_raw_data_ingestion.RawDataIngestionTestCase.test_schema_drift_missing_expected_column_raises_value_error) ... ok
+2026-12-03T15:32:10.4270015Z test_rejected_records_have_lineage (test_transformations.TransformationTestCase.test_rejected_records_have_lineage) ... ok
+2026-12-03T15:32:10.4273870Z Ran 193 tests in 0.520s
+2026-12-03T15:32:10.4325191Z [METRICS] rows_read=10 | rows_written=9 | rows_rejected=1
+2026-12-03T15:32:10.4328111Z [METRICS] rows_read=10 | rows_written=9 | rows_rejected=1
+2026-12-03T15:32:10.6264717Z test_duplicate_pair_blocks (test_ingest.PawchoiceTests.test_duplicate_pair_blocks) ... ok
+2026-12-03T15:32:10.6936762Z test_missing_file_and_recovery (test_ingest.PawchoiceTests.test_missing_file_and_recovery) ... ok
+2026-12-03T15:32:10.7450610Z test_month_incremental_and_reconcile (test_ingest.PawchoiceTests.test_month_incremental_and_reconcile) ... ok
+2026-12-03T15:32:10.7735667Z test_order_grain_and_refund_conflict (test_ingest.PawchoiceTests.test_order_grain_and_refund_conflict) ... ok
+2026-12-03T15:32:10.8200445Z test_privacy_and_key_change (test_ingest.PawchoiceTests.test_privacy_and_key_change) ... ok
+2026-12-03T15:32:10.8528334Z test_replay (test_ingest.PawchoiceTests.test_replay) ... ok
+2026-12-03T15:32:10.9140425Z test_schema_drift (test_ingest.PawchoiceTests.test_schema_drift) ... ok
+2026-12-03T15:32:10.9290787Z test_snapshot_update (test_ingest.PawchoiceTests.test_snapshot_update) ... ok
+2026-12-03T15:32:10.9291848Z Ran 13 tests in 0.350s
+2026-12-03T15:32:10.9292101Z OK

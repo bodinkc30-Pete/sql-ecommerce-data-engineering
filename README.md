@@ -1440,3 +1440,13 @@ The public repository should contain only safe source code, SQL, configuration, 
 Data Engineering Portfolio Project
 
 Focused on building reliable, testable, privacy-aware, reproducible, observable, recoverable, and explainable data pipelines.
+
+## Evidence audit — 4 December 2026
+
+Hosted regression ran 193 existing tests and 13 synthetic TikTok adapter tests; order/SKU grain, schema drift, replay, missing-file recovery, and privacy checks passed. Selected demo metrics show 10 read, 9 written, 1 rejected.
+
+[Evidence register, execution scope and remaining gaps](docs/evidence/audit-20261204/EVIDENCE.md) | [Original CI run](https://github.com/bodinkc30-Pete/sql-ecommerce-data-engineering/actions/runs/47139668405) | [Selected execution log](docs/evidence/audit-20261204/selected-execution-log.txt)
+
+![Actual GitHub Actions screenshot](docs/evidence/audit-20261204/ci-direct.png)
+
+The linked register distinguishes native UI screenshots, log-view captures, simulations and unverified production controls.
