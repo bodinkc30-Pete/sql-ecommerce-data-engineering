@@ -17,6 +17,10 @@ The public repository is intentionally safe to clone, inspect, test, and run wit
 
 [Evidence review and incident case study](docs/evidence/EVIDENCE_REVIEW_20261202.md) | [Missing-source recovery](docs/evidence/2026-12-02/missing-source-recovery-log-view.png) | [Test and quality log view](docs/evidence/2026-12-02/demo-tests-quality-log-view.png) | [Machine-readable results](docs/evidence/2026-12-02/verification.json). Fresh isolated synthetic demo: 189 passed, 4 expected skips, zero failures; declared recovery and 27/27 source-to-core row counts verified.
 
+## TikTok Shop sales and order ingestion extension — 3 December 2026
+
+A separate private-data adapter supports monthly reports, immutable file-hash loads, order/SKU snapshot history, exact daily-to-monthly GMV checks, refund ambiguity flags and HMAC tokenization. Public reproducibility uses synthetic fixtures only. [Module](labs/pawchoice/README.md) | [Synthetic test evidence](docs/evidence/pawchoice-extension-20261203/ACCEPTANCE.md).
+
 ## Project at a Glance
 
 | Area | Current implementation |

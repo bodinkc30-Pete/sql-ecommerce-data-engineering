@@ -59,6 +59,9 @@ jobs:
           PYTHONUTF8: "1"
         run: python -m unittest discover -s tests -p "test_*.py" -v
 
+      - name: Validate synthetic TikTok ingestion extension
+        run: python -m unittest discover -s labs/pawchoice -p "test_*.py" -v
+
       - name: Upload pipeline artifacts
         if: always()
         uses: actions/upload-artifact@v7

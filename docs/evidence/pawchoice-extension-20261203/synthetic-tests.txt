@@ -1,0 +1,18 @@
+test_csv_schema_drift (test_ingest.PawchoiceTests.test_csv_schema_drift) ... ok
+test_duplicate_pair_blocks (test_ingest.PawchoiceTests.test_duplicate_pair_blocks) ... ok
+test_mismatch_rolls_back (test_ingest.PawchoiceTests.test_mismatch_rolls_back) ... ok
+test_missing_file_and_recovery (test_ingest.PawchoiceTests.test_missing_file_and_recovery) ... ok
+test_month_incremental_and_reconcile (test_ingest.PawchoiceTests.test_month_incremental_and_reconcile) ... ok
+test_order_conflict_blocks (test_ingest.PawchoiceTests.test_order_conflict_blocks) ... ok
+test_order_grain_and_refund_conflict (test_ingest.PawchoiceTests.test_order_grain_and_refund_conflict) ... ok
+test_percent_preserves_unit (test_ingest.PawchoiceTests.test_percent_preserves_unit) ... ok
+test_privacy_and_key_change (test_ingest.PawchoiceTests.test_privacy_and_key_change) ... ok
+test_replay (test_ingest.PawchoiceTests.test_replay) ... ok
+test_same_scope_review (test_ingest.PawchoiceTests.test_same_scope_review) ... ok
+test_schema_drift (test_ingest.PawchoiceTests.test_schema_drift) ... ok
+test_snapshot_update (test_ingest.PawchoiceTests.test_snapshot_update) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.242s
+
+OK
