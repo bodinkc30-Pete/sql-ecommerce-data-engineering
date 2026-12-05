@@ -1,0 +1,33 @@
+{
+  "source": "cac4a136e60ecce9b62f2a5cd5018447855ba61d",
+  "ast_equivalent": 49,
+  "runs": {
+    "fresh": {
+      "exit": 0,
+      "seconds": 1.223
+    },
+    "pipeline": {
+      "exit": 0,
+      "seconds": 3.251
+    },
+    "export": {
+      "exit": 0,
+      "seconds": 0.14
+    },
+    "tests": {
+      "exit": 0,
+      "seconds": 7.536
+    },
+    "pawchoice": {
+      "exit": 0,
+      "seconds": 1.712
+    }
+  },
+  "stable_business_hashes": {
+    "sample_campaign_payment_summary.csv": "7eb205ce29b75018abb241fb4018e89487d0b0d7d14dcecc5a9ceed52136263a",
+    "sample_ecommerce_daily_sales.csv": "dcd8187381d29f1ce8561ad51c3a84bf4cc97ee942c602a2783e073d71d5b45d",
+    "sample_payment_status_summary.csv": "fbd5631be789f8de8c8ecf73f3681ca44dbde0ac503c8888bb97d8fc7fe73e78",
+    "sample_rejected_record_summary.csv": "f7af2c005915a3d14ab2877a6bca390103038cfdcaef2f9a506f1304a7230e79"
+  },
+  "stable_business_hashes_equal": true
+}

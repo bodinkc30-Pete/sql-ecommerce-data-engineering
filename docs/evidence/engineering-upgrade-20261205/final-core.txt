@@ -1,0 +1,16 @@
+........................................................................ [ 37%]
+......................................... [ 58%]
+..........................................................s....s.s [ 92%]
+....s.........                                                           [100%]
+============================== warnings summary ===============================
+.venv\Lib\site-packages\fastapi\telemetry\_api.py:10
+  D:\Neo-Workspace\90-Backups\DE-Upgrade-P01-20261205\pilot-p01\.venv\Lib\site-packages\fastapi\telemetry\_api.py:10: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+    from opentelemetry._logs import Logger, LoggerProvider, SeverityNumber
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_transformations.py:273: ข้ามการทดสอบข้อมูล Pawchoice เพราะ Pipeline กำลังใช้ Demo Mode
+SKIPPED [1] tests\test_transformations.py:303: ข้ามการทดสอบข้อมูล Pawchoice เพราะ Pipeline กำลังใช้ Demo Mode
+SKIPPED [1] tests\test_transformations.py:288: ข้ามการทดสอบข้อมูล Pawchoice เพราะ Pipeline กำลังใช้ Demo Mode
+SKIPPED [1] tests\test_transformations.py:255: ข้ามการทดสอบข้อมูล Pawchoice เพราะ Pipeline กำลังใช้ Demo Mode
+189 passed, 4 skipped, 1 warning, 37 subtests passed in 2.54s

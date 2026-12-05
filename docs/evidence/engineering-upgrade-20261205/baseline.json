@@ -1,0 +1,40 @@
+{
+  "source": "cac4a136e60ecce9b62f2a5cd5018447855ba61d",
+  "versions": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "openpyxl": "3.1.5",
+    "fastapi": "0.165.1",
+    "uvicorn": "0.55.0",
+    "httpx2": "2.18.0"
+  },
+  "runs": {
+    "fresh": {
+      "exit": 0,
+      "seconds": 1.0
+    },
+    "pipeline": {
+      "exit": 0,
+      "seconds": 4.289
+    },
+    "export": {
+      "exit": 0,
+      "seconds": 0.124
+    },
+    "tests": {
+      "exit": 0,
+      "seconds": 9.343
+    },
+    "pawchoice": {
+      "exit": 0,
+      "seconds": 1.528
+    }
+  },
+  "sample_hashes": {
+    "sample_campaign_payment_summary.csv": "7eb205ce29b75018abb241fb4018e89487d0b0d7d14dcecc5a9ceed52136263a",
+    "sample_data_quality_summary.csv": "06a0c6ade13df170966d5c101c246833b5d3cf324b1ae76555badce44bd4d91b",
+    "sample_ecommerce_daily_sales.csv": "dcd8187381d29f1ce8561ad51c3a84bf4cc97ee942c602a2783e073d71d5b45d",
+    "sample_payment_status_summary.csv": "fbd5631be789f8de8c8ecf73f3681ca44dbde0ac503c8888bb97d8fc7fe73e78",
+    "sample_pipeline_run_summary.csv": "b8d78310638eca054ca4508f9a7edaba70f62cd64a6ab39f4c0d7950f85b8a7b",
+    "sample_rejected_record_summary.csv": "f7af2c005915a3d14ab2877a6bca390103038cfdcaef2f9a506f1304a7230e79"
+  }
+}

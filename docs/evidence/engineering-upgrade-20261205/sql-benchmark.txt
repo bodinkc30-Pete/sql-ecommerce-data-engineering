@@ -1,0 +1,37 @@
+[INFO] Creating 100,000 orders and 100,000 payments...
+
+[BASELINE] Current indexes
+
+=== DAILY_SALES BEFORE QUERY PLAN ===
+(8, 0, 167, 'SEARCH orders USING INDEX idx_orders_order_status (order_status=?)')
+(13, 0, 0, 'USE TEMP B-TREE FOR GROUP BY')
+
+=== PAYMENT_DAILY BEFORE QUERY PLAN ===
+(8, 0, 191, 'SCAN payments USING INDEX idx_payments_payment_date')
+(11, 0, 0, 'USE TEMP B-TREE FOR GROUP BY')
+(54, 0, 0, 'USE TEMP B-TREE FOR ORDER BY')
+
+[CANDIDATE] Adding composite indexes
+
+=== DAILY_SALES AFTER QUERY PLAN ===
+(8, 0, 168, 'SEARCH orders USING INDEX idx_orders_status_date (order_status=?)')
+
+=== PAYMENT_DAILY AFTER QUERY PLAN ===
+(8, 0, 192, 'SCAN payments USING INDEX idx_payments_date_status')
+(43, 0, 0, 'USE TEMP B-TREE FOR ORDER BY')
+
+============================================================
+[BENCHMARK RESULTS]
+Rows per table: 100,000
+Rounds per query: 20
+
+DAILY_SALES
+  Before: 12.821 ms
+  After : 10.490 ms
+  Speedup: 1.22x
+
+PAYMENT_DAILY
+  Before: 75.956 ms
+  After : 36.777 ms
+  Speedup: 2.07x
+============================================================

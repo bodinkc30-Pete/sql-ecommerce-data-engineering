@@ -1,0 +1,20 @@
+{
+  "rows_per_table": 100000,
+  "rounds_per_query": 20,
+  "method": "existing benchmark; average of 20 warm queries per condition, no controlled CPU/RSS or cold cache; composite indexes already defined in repository",
+  "query_parity": [
+    {
+      "groups": 73,
+      "maximum_absolute_total_difference": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "groups": 365,
+      "maximum_absolute_total_difference": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    }
+  ],
+  "scope": "disposable synthetic benchmark database only"
+}

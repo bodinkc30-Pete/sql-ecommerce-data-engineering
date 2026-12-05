@@ -1,0 +1,5 @@
+54	E701	[ ] multiple-statements-on-one-line-colon
+34	E702	[ ] multiple-statements-on-one-line-semicolon
+ 1	F401	[*] unused-import
+Found 89 errors.
+[*] 1 fixable with the `--fix` option.

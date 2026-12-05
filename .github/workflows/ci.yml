@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - upgrade/p01-engineering-standard
   pull_request:
     branches:
       - main
@@ -97,3 +98,23 @@ jobs:
             --name sql-ecommerce-docker-ci \
             sql-ecommerce-data-engineering:ci \
             sh -c "python -m unittest tests.test_fresh_database_setup -v && python scripts/05_run_pipeline.py && python scripts/06_export_portfolio_outputs.py && python -m unittest discover -s tests -p 'test_*.py' -v"
+
+  locked-engineering:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install uv==0.12.10
+      - run: uv sync --locked --python 3.12
+      - run: uv run --locked ruff check scripts api airflow tests labs/pawchoice
+      - run: uv run --locked ruff format --check labs/pawchoice
+      - name: Verify synthetic demo
+        run: |
+          python -c "import json; from pathlib import Path; assert json.loads(Path('config/pipeline_config.json').read_text(encoding='utf-8'))['pipeline']['mode']=='demo'; assert not list(Path('data/raw/pawchoice').glob('*.xlsx'))"
+          uv run --locked python -m unittest tests.test_fresh_database_setup -v
+          uv run --locked python scripts/05_run_pipeline.py
+          uv run --locked python scripts/06_export_portfolio_outputs.py
+      - run: uv run --locked pytest -q tests
+      - run: uv run --locked pytest -q labs/pawchoice

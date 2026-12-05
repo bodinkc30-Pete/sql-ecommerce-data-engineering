@@ -1456,3 +1456,7 @@ The linked register distinguishes native UI screenshots, log-view captures, simu
 Fresh run of the repository TikTok adapter with fictional two-month reports and three order-item rows. 61 daily rows, two orders, three items, one refund conflict, three PASS, two SKIP and one deliberate SOURCE_MISSING failure. Monthly GMV reconciled, integrity_check ok, zero foreign-key violations. Amounts are synthetic satang. Missing-source audit is shown; a linked recovery of that missing file was not asserted in this run.
 
 [Native SQL captures, reproducibility, machine-readable results and boundaries](docs/evidence/native-sql-20261204/EVIDENCE.md).
+
+## Engineering upgrade (2026-12-05)
+
+[Before/after engineering evidence, synthetic contracts and index benchmark](docs/evidence/engineering-upgrade-20261205/EVIDENCE.md). Locked Python 3.12 tooling, scoped Pawchoice formatting, 189 core tests passed with 4 expected skips and 20 adapter tests passed. Four stable business reports byte-identical; existing index benchmark reverified. No private data or architecture changes.
