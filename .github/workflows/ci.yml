@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - upgrade/p01-engineering-standard
+      - upgrade/neo-reusable-qa-integration
   pull_request:
     branches:
       - main
@@ -118,3 +119,12 @@ jobs:
           uv run --locked python scripts/06_export_portfolio_outputs.py
       - run: uv run --locked pytest -q tests
       - run: uv run --locked pytest -q labs/pawchoice
+
+  neo-qa:
+    needs: ["test", "docker-test", "locked-engineering"]
+    if: always()
+    uses: bodinkc30-Pete/data-engineering-portfolio/.github/workflows/neo-qa-reusable.yml@b2e22066be52edfd3610a0cce9703a9dfca82e26
+    with:
+      gate_sha: b2e22066be52edfd3610a0cce9703a9dfca82e26
+      required_jobs: '["test","docker-test","locked-engineering"]'
+      observed_jobs: ${{ format('{{"test":"{0}","docker-test":"{1}","locked-engineering":"{2}"}}', needs['test'].result, needs['docker-test'].result, needs['locked-engineering'].result) }}
