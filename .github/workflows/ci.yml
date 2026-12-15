@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Deliberate synthetic protection pilot failure (do not merge)
+        run: exit 1
       - name: Checkout repository
         uses: actions/checkout@v6
 
